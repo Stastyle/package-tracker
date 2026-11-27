@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Package Tracker</string>
+    <string name="request">צור אפליקציה שמנטרת את הודעות ה sms שלי עבור חבילות שהגיעו ומוכנות לאיסוף.
+תויע לי תזכורת שיש לי חבילות שטרם נאספו, תרכז לפי מיקומים (לפעמים מופיע ככתובת, לפעמים כבית עסק) ולפעמים יש הודעות של שליח שאמור להגיע היום. לפעמים יש הודעות אישור שהחבילה נמסרה וחשוב להתריע גם על זה שאדע מתי השליח השאיר אותה. תבדוק אל מול היסטוריית הודעות</string>
+    <string name="label">Being built</string>
+    <string name="request_label">What you asked for</string>
+    <string name="building_note">The AI is writing the screens. This screen shows until it is done.</string>
+</resources>

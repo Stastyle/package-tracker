@@ -1,0 +1,15 @@
+{
+  "schema": "touchless.studio.project\/1",
+  "name": "Package Tracker",
+  "package": "com.touchless.studio.packagetrackerbb244c",
+  "version_code": 13,
+  "version_name": "1.0",
+  "min_sdk": 26,
+  "target_sdk": 35,
+  "icon_color": "#FF4D5E",
+  "design": {
+    "seed": "#FF4D5E",
+    "personality": "playful",
+    "style": "playful"
+  }
+}
